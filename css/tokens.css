@@ -1,0 +1,38 @@
+/* Edit this file to restyle the whole site. */
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-bg: #ffffff;
+  --color-surface: #efefef;        /* search pill, chips */
+  --color-surface-hover: #e2e2e2;
+  --color-text: #111111;
+  --color-muted: #6b6b6b;
+  --color-accent: #e60023;
+  --color-focus: #0074e8;
+  --color-placeholder: #e9e9e9;    /* behind images while they load */
+  --color-overlay: rgba(0, 0, 0, .42);
+  --color-on-overlay: #ffffff;
+
+  --radius-card: 20px;
+  --radius-media: 32px;
+  --radius-chip: 16px;
+  --radius-pill: 999px;
+
+  --gap: 16px;
+  --sidebar-w: 76px;
+  --bar-h: 68px;
+  --cols: 2;
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: .2s;
+}
+
+[data-theme='dark'] {
+  --color-bg: #121212;
+  --color-surface: #2a2a2a;
+  --color-surface-hover: #393939;
+  --color-text: #f1f1f1;
+  --color-muted: #a3a3a3;
+  --color-placeholder: #242424;
+  --color-overlay: rgba(0, 0, 0, .55);
+}
