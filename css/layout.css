@@ -27,8 +27,8 @@ main:focus { outline: none; }
 @keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 /* Masonry: 6 / 4 / 3 / 2 columns */
-.masonry { display: flex; gap: var(--gap); align-items: flex-start; }
-.masonry__col { flex: 1 1 0; min-width: 0; }
+.masonry { position: relative; }
+.masonry > .card { position: absolute; margin: 0; }
 @media (min-width: 640px)  { :root { --cols: 3; } }
 @media (min-width: 1000px) { :root { --cols: 4; } }
 @media (min-width: 1500px) { :root { --cols: 6; } }
