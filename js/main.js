@@ -7,6 +7,8 @@ import { MasonryGrid } from './components/MasonryGrid.js';
 import { DesignDetail } from './components/DesignDetail.js';
 import { Recommendations } from './components/Recommendations.js';
 
+// Always start at the top (otherwise the browser restores the old scroll position on refresh)
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 // New random order on every page load; stays fixed until the next refresh.
 const shuffle = (list) => {
   const a = [...list];
